@@ -12,7 +12,7 @@
 
 ### *lsa*BGC-Pan - *mine the pan-BGC-ome of a microbial taxon for biosynthetic golden nuggets.*
 
-*lsa*BGC-Pan reconfigures [*lsa*BGC](https://github.com/Kalan-Lab/lsaBGC) for easier installation via either Bioconda or Docker and features a new workflow bearing the same name as the repo. In addition to easier usability, there are some new analytical modules -e.g. (de-)association testing of BGC ortholog groups and GCFs and an improved framework for inferring horizontal transfer. Starting in v1.2.0, we also integrate our software for multi-species orthology inference, [bofasa](https://github.com/raufs/bofasa), to improve the usage of lsaBGC-Pan for genus-wide taxon pan-BGC-ome investigations.
+*lsa*BGC-Pan reconfigures [*lsa*BGC](https://github.com/Kalan-Lab/lsaBGC) for easier installation via either Bioconda or Docker and features a new workflow bearing the same name as the repo. In addition to easier usability, there are some new analytical modules -e.g. (de-)association testing of BGC ortholog groups and GCFs and an improved framework for inferring horizontal transfer. Starting in v1.2.0, we also integrate our software for multi-species orthology inference, [bofasa](https://github.com/raufs/bofasa), to improve the usage of lsaBGC-Pan for genus-wide pan-BGC-ome investigations.
 
 <p align="center">
 <img src="https://github.com/Kalan-Lab/lsaBGC-Pan/assets/4260723/3aa3426e-39d6-4d25-91a3-44be288a6ad4" width="300">
