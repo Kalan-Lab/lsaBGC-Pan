@@ -1033,7 +1033,19 @@ is experimental and might cause issues.
 		gwlf_handle.close()
 		sblf_handle.close()
 		dblf_handle.close()
-				
+
+		# make sure at least one BGC was found before proceeding (the checkpoint is not written, so a rerun with
+		# -y/--resume will redo Step 1).
+		with open(detailed_BGC_listing_file) as odblf:
+			bgc_count = sum(1 for i, line in enumerate(odblf) if i > 0 and line.strip())
+		if bgc_count == 0:
+			msg = 'Error: no BGCs were found across any of the samples in Step 1. If GECCO was run, check that it ran\n' \
+				  'successfully (warnings above would indicate it exited with a non-zero return code) - e.g. by\n' \
+				  'running one of the gecco commands listed in %s manually.' % (outdir + 'Progress.log')
+			sys.stderr.write(msg + '\n')
+			logObject.error(msg)
+			sys.exit(1)
+
 		pathlib.Path(step_1_checkpoint_file).touch()
 
 	# Step 2: Perform orthology inference
